@@ -4,36 +4,36 @@
     <title>Textes à la pelle - Flux Personnalisé</title>
     <link>https://textes-a-la-pelle.fr</link>
     <description>Suivi automatisé des derniers concours d'écriture.</description>
-    <lastBuildDate>Tue, 01 Dec 2026 10:53:58 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 08:23:49 GMT</lastBuildDate>
     <item>
-        <title><![CDATA[[Éditions associatives de La Crypte] Concours de poésie - Prix de la Crypte 2027]]></title>
+        <title><![CDATA[[Bibliothèque publique d'information, Lettre Zola] Concours de micronouvelles - Écrire le réel]]></title>
         <link>https://textes-a-la-pelle.fr?id=0</link>
         <description><![CDATA[Date limite : Non spécifiée. Consultez le site pour plus de détails.]]></description>
-        <guid isPermaLink="false">talp-0-Tue,01Dec</guid>
+        <guid isPermaLink="false">talp-0-Wed,02Dec</guid>
+    </item>
+    <item>
+        <title><![CDATA[[Comité de lecture Lectures à la Plaje] Appel à textes 2026]]></title>
+        <link>https://textes-a-la-pelle.fr?id=1</link>
+        <description><![CDATA[Date limite : Non spécifiée. Consultez le site pour plus de détails.]]></description>
+        <guid isPermaLink="false">talp-1-Wed,02Dec</guid>
+    </item>
+    <item>
+        <title><![CDATA[[Journal Quinzaines] Concours de nouvelles]]></title>
+        <link>https://textes-a-la-pelle.fr?id=2</link>
+        <description><![CDATA[Date limite : Non spécifiée. Consultez le site pour plus de détails.]]></description>
+        <guid isPermaLink="false">talp-2-Wed,02Dec</guid>
+    </item>
+    <item>
+        <title><![CDATA[[Éditions associatives de La Crypte] Concours de poésie - Prix de la Crypte 2027]]></title>
+        <link>https://textes-a-la-pelle.fr?id=3</link>
+        <description><![CDATA[Date limite : Non spécifiée. Consultez le site pour plus de détails.]]></description>
+        <guid isPermaLink="false">talp-3-Wed,02Dec</guid>
     </item>
     <item>
         <title><![CDATA[[Éditions Les Presses de la Cité] Concours d'écriture - Prix Jean Anglade du Premier Roman 2027]]></title>
-        <link>https://textes-a-la-pelle.fr?id=1</link>
-        <description><![CDATA[Date limite : Non spécifiée. Consultez le site pour plus de détails.]]></description>
-        <guid isPermaLink="false">talp-1-Tue,01Dec</guid>
-    </item>
-    <item>
-        <title><![CDATA[[Association Les Ancres Noires] Concours de nouvelles - Prix Ancres Noires de la nouvelle 2027]]></title>
-        <link>https://textes-a-la-pelle.fr?id=2</link>
-        <description><![CDATA[Date limite : Non spécifiée. Consultez le site pour plus de détails.]]></description>
-        <guid isPermaLink="false">talp-2-Tue,01Dec</guid>
-    </item>
-    <item>
-        <title><![CDATA[[Fanzine Débandade] Appel à textes]]></title>
-        <link>https://textes-a-la-pelle.fr?id=3</link>
-        <description><![CDATA[Date limite : Non spécifiée. Consultez le site pour plus de détails.]]></description>
-        <guid isPermaLink="false">talp-3-Tue,01Dec</guid>
-    </item>
-    <item>
-        <title><![CDATA[[Ambre Thual - Master 2 Métiers du livre et de l'édition à Rennes 2] Appel à textes romance historique]]></title>
         <link>https://textes-a-la-pelle.fr?id=4</link>
         <description><![CDATA[Date limite : Non spécifiée. Consultez le site pour plus de détails.]]></description>
-        <guid isPermaLink="false">talp-4-Tue,01Dec</guid>
+        <guid isPermaLink="false">talp-4-Wed,02Dec</guid>
     </item>
 </channel>
 </rss>
