@@ -4,36 +4,36 @@
     <title>Textes à la pelle - Flux Personnalisé</title>
     <link>https://textes-a-la-pelle.fr</link>
     <description>Suivi automatisé des derniers concours d'écriture.</description>
-    <lastBuildDate>Tue, 08 Dec 2026 20:44:01 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 05:05:58 GMT</lastBuildDate>
     <item>
-        <title><![CDATA[[Association Les amis de Nora Lou] Concours de nouvelles du trail Passepartout 2027]]></title>
+        <title><![CDATA[[Académie des Jeux floraux] Concours de poésie - Concours Victor-Hugo des jeunes poètes francophones]]></title>
         <link>https://textes-a-la-pelle.fr?id=0</link>
         <description><![CDATA[Date limite : Non spécifiée. Consultez le site pour plus de détails.]]></description>
-        <guid isPermaLink="false">talp-0-Tue,08Dec</guid>
+        <guid isPermaLink="false">talp-0-Wed,09Dec</guid>
+    </item>
+    <item>
+        <title><![CDATA[[Association Initiales] Concours d'écriture - Dis-moi dix mots édition 2027]]></title>
+        <link>https://textes-a-la-pelle.fr?id=1</link>
+        <description><![CDATA[Date limite : Non spécifiée. Consultez le site pour plus de détails.]]></description>
+        <guid isPermaLink="false">talp-1-Wed,09Dec</guid>
+    </item>
+    <item>
+        <title><![CDATA[[Association Les amis de Nora Lou] Concours de nouvelles du trail Passepartout 2027]]></title>
+        <link>https://textes-a-la-pelle.fr?id=2</link>
+        <description><![CDATA[Date limite : Non spécifiée. Consultez le site pour plus de détails.]]></description>
+        <guid isPermaLink="false">talp-2-Wed,09Dec</guid>
     </item>
     <item>
         <title><![CDATA[[Service Culture de la Ville de La Couronne] Concours de nouvelles]]></title>
-        <link>https://textes-a-la-pelle.fr?id=1</link>
+        <link>https://textes-a-la-pelle.fr?id=3</link>
         <description><![CDATA[Date limite : Non spécifiée. Consultez le site pour plus de détails.]]></description>
-        <guid isPermaLink="false">talp-1-Tue,08Dec</guid>
+        <guid isPermaLink="false">talp-3-Wed,09Dec</guid>
     </item>
     <item>
         <title><![CDATA[[Association Le Lecteur du Val] Concours de nouvelles - 29e Concours de nouvelles du Lecteur du Val, en français ou en occitan]]></title>
-        <link>https://textes-a-la-pelle.fr?id=2</link>
-        <description><![CDATA[Date limite : Non spécifiée. Consultez le site pour plus de détails.]]></description>
-        <guid isPermaLink="false">talp-2-Tue,08Dec</guid>
-    </item>
-    <item>
-        <title><![CDATA[[Short Édition] Appel à textes - Histoires Très Courtes]]></title>
-        <link>https://textes-a-la-pelle.fr?id=3</link>
-        <description><![CDATA[Date limite : Non spécifiée. Consultez le site pour plus de détails.]]></description>
-        <guid isPermaLink="false">talp-3-Tue,08Dec</guid>
-    </item>
-    <item>
-        <title><![CDATA[[Association de Littérature et de Poésie des Savoie, Ville d'Annecy] Concours de poésie d'Annecy - Printemps des Poètes 2027]]></title>
         <link>https://textes-a-la-pelle.fr?id=4</link>
         <description><![CDATA[Date limite : Non spécifiée. Consultez le site pour plus de détails.]]></description>
-        <guid isPermaLink="false">talp-4-Tue,08Dec</guid>
+        <guid isPermaLink="false">talp-4-Wed,09Dec</guid>
     </item>
 </channel>
 </rss>
