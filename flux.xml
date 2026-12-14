@@ -4,36 +4,36 @@
     <title>Textes à la pelle - Flux Personnalisé</title>
     <link>https://textes-a-la-pelle.fr</link>
     <description>Suivi automatisé des derniers concours d'écriture.</description>
-    <lastBuildDate>Sun, 13 Dec 2026 13:53:15 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 04:45:17 GMT</lastBuildDate>
     <item>
-        <title><![CDATA[[Association romande pour la promotion de la science-fiction] Appel à textes - Prix de l'Ailleurs 2027]]></title>
+        <title><![CDATA[[Association PHILÉMON, Société des Poètes et Artistes de France Occitanie] Concours d'écriture - Grand Prix Littéraire international 2027]]></title>
         <link>https://textes-a-la-pelle.fr?id=0</link>
         <description><![CDATA[Date limite : Non spécifiée. Consultez le site pour plus de détails.]]></description>
-        <guid isPermaLink="false">talp-0-Sun,13Dec</guid>
+        <guid isPermaLink="false">talp-0-Mon,14Dec</guid>
+    </item>
+    <item>
+        <title><![CDATA[[Région Grand Est] Concours de nouvelles - Prix de la Nouvelle Littéraire des Lycéens du Grand Est]]></title>
+        <link>https://textes-a-la-pelle.fr?id=1</link>
+        <description><![CDATA[Date limite : Non spécifiée. Consultez le site pour plus de détails.]]></description>
+        <guid isPermaLink="false">talp-1-Mon,14Dec</guid>
+    </item>
+    <item>
+        <title><![CDATA[[Fondation Émile-Nelligan] Concours de poésie - Prix Émile-Nelligan]]></title>
+        <link>https://textes-a-la-pelle.fr?id=2</link>
+        <description><![CDATA[Date limite : Non spécifiée. Consultez le site pour plus de détails.]]></description>
+        <guid isPermaLink="false">talp-2-Mon,14Dec</guid>
+    </item>
+    <item>
+        <title><![CDATA[[Association romande pour la promotion de la science-fiction] Appel à textes - Prix de l'Ailleurs 2027]]></title>
+        <link>https://textes-a-la-pelle.fr?id=3</link>
+        <description><![CDATA[Date limite : Non spécifiée. Consultez le site pour plus de détails.]]></description>
+        <guid isPermaLink="false">talp-3-Mon,14Dec</guid>
     </item>
     <item>
         <title><![CDATA[[Police nationale, Festival international Quais du polar] Concours de nouvelles - Prix littéraire des lycéens court polar]]></title>
-        <link>https://textes-a-la-pelle.fr?id=1</link>
-        <description><![CDATA[Date limite : Non spécifiée. Consultez le site pour plus de détails.]]></description>
-        <guid isPermaLink="false">talp-1-Sun,13Dec</guid>
-    </item>
-    <item>
-        <title><![CDATA[[Association des auteurs des Hauts de France] Concours de poésie - Prix junior de poésie ADAN]]></title>
-        <link>https://textes-a-la-pelle.fr?id=2</link>
-        <description><![CDATA[Date limite : Non spécifiée. Consultez le site pour plus de détails.]]></description>
-        <guid isPermaLink="false">talp-2-Sun,13Dec</guid>
-    </item>
-    <item>
-        <title><![CDATA[[Association Grabuge] Concours de nouvelles 2026-2027]]></title>
-        <link>https://textes-a-la-pelle.fr?id=3</link>
-        <description><![CDATA[Date limite : Non spécifiée. Consultez le site pour plus de détails.]]></description>
-        <guid isPermaLink="false">talp-3-Sun,13Dec</guid>
-    </item>
-    <item>
-        <title><![CDATA[[Association des auteurs des Hauts de France] Concours d'écriture - Prix sénior de poésie et de micronouvelle de la Francophonie des Hauts-de-France]]></title>
         <link>https://textes-a-la-pelle.fr?id=4</link>
         <description><![CDATA[Date limite : Non spécifiée. Consultez le site pour plus de détails.]]></description>
-        <guid isPermaLink="false">talp-4-Sun,13Dec</guid>
+        <guid isPermaLink="false">talp-4-Mon,14Dec</guid>
     </item>
 </channel>
 </rss>
