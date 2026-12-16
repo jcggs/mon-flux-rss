@@ -4,36 +4,36 @@
     <title>Textes à la pelle - Flux Personnalisé</title>
     <link>https://textes-a-la-pelle.fr</link>
     <description>Suivi automatisé des derniers concours d'écriture.</description>
-    <lastBuildDate>Tue, 15 Dec 2026 15:52:31 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 07:35:16 GMT</lastBuildDate>
     <item>
-        <title><![CDATA[[Académie française] Concours d'écriture - Prix de poésie et de littérature des fondations de l'Académie française 2027]]></title>
+        <title><![CDATA[[Espace muséal d'Andenne Le Phare, Bibliothèque d'Andenne] Concours de nouvelles d'Andenne 2026-2027]]></title>
         <link>https://textes-a-la-pelle.fr?id=0</link>
         <description><![CDATA[Date limite : Non spécifiée. Consultez le site pour plus de détails.]]></description>
-        <guid isPermaLink="false">talp-0-Tue,15Dec</guid>
+        <guid isPermaLink="false">talp-0-Wed,16Dec</guid>
+    </item>
+    <item>
+        <title><![CDATA[[Académie française] Concours d'écriture - Prix de poésie et de littérature des fondations de l'Académie française 2027]]></title>
+        <link>https://textes-a-la-pelle.fr?id=1</link>
+        <description><![CDATA[Date limite : Non spécifiée. Consultez le site pour plus de détails.]]></description>
+        <guid isPermaLink="false">talp-1-Wed,16Dec</guid>
     </item>
     <item>
         <title><![CDATA[[Marelle, revue associative indépendante] Appel à textes - Sonaïe, premier numéro]]></title>
-        <link>https://textes-a-la-pelle.fr?id=1</link>
+        <link>https://textes-a-la-pelle.fr?id=2</link>
         <description><![CDATA[Date limite : Non spécifiée. Consultez le site pour plus de détails.]]></description>
-        <guid isPermaLink="false">talp-1-Tue,15Dec</guid>
+        <guid isPermaLink="false">talp-2-Wed,16Dec</guid>
     </item>
     <item>
         <title><![CDATA[[Association PHILÉMON, Société des Poètes et Artistes de France Occitanie] Concours d'écriture - Grand Prix Littéraire international 2027]]></title>
-        <link>https://textes-a-la-pelle.fr?id=2</link>
+        <link>https://textes-a-la-pelle.fr?id=3</link>
         <description><![CDATA[Date limite : Non spécifiée. Consultez le site pour plus de détails.]]></description>
-        <guid isPermaLink="false">talp-2-Tue,15Dec</guid>
+        <guid isPermaLink="false">talp-3-Wed,16Dec</guid>
     </item>
     <item>
         <title><![CDATA[[Région Grand Est] Concours de nouvelles - Prix de la Nouvelle Littéraire des Lycéens du Grand Est]]></title>
-        <link>https://textes-a-la-pelle.fr?id=3</link>
-        <description><![CDATA[Date limite : Non spécifiée. Consultez le site pour plus de détails.]]></description>
-        <guid isPermaLink="false">talp-3-Tue,15Dec</guid>
-    </item>
-    <item>
-        <title><![CDATA[[Fondation Émile-Nelligan] Concours de poésie - Prix Émile-Nelligan]]></title>
         <link>https://textes-a-la-pelle.fr?id=4</link>
         <description><![CDATA[Date limite : Non spécifiée. Consultez le site pour plus de détails.]]></description>
-        <guid isPermaLink="false">talp-4-Tue,15Dec</guid>
+        <guid isPermaLink="false">talp-4-Wed,16Dec</guid>
     </item>
 </channel>
 </rss>
