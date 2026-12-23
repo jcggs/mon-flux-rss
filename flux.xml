@@ -4,36 +4,36 @@
     <title>Textes à la pelle - Flux Personnalisé</title>
     <link>https://textes-a-la-pelle.fr</link>
     <description>Suivi automatisé des derniers concours d'écriture.</description>
-    <lastBuildDate>Tue, 22 Dec 2026 22:40:29 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 02:55:31 GMT</lastBuildDate>
     <item>
-        <title><![CDATA[[Service Culture et Vie des Campus de l’Université Bretagne Sud, Festival de films Pêcheurs du Monde] Concours de nouvelles - Concours d'écriture de nouvelle courte]]></title>
+        <title><![CDATA[[Bookbouquine Éditions] Résidence d'écriture pour se perfectionner dans l'écriture de nouvelles]]></title>
         <link>https://textes-a-la-pelle.fr?id=0</link>
         <description><![CDATA[Date limite : Non spécifiée. Consultez le site pour plus de détails.]]></description>
-        <guid isPermaLink="false">talp-0-Tue,22Dec</guid>
+        <guid isPermaLink="false">talp-0-Wed,23Dec</guid>
+    </item>
+    <item>
+        <title><![CDATA[[Service Culture et Vie des Campus de l’Université Bretagne Sud, Festival de films Pêcheurs du Monde] Concours de nouvelles - Concours d'écriture de nouvelle courte]]></title>
+        <link>https://textes-a-la-pelle.fr?id=1</link>
+        <description><![CDATA[Date limite : Non spécifiée. Consultez le site pour plus de détails.]]></description>
+        <guid isPermaLink="false">talp-1-Wed,23Dec</guid>
     </item>
     <item>
         <title><![CDATA[[Revue Mœbius] Appel de textes]]></title>
-        <link>https://textes-a-la-pelle.fr?id=1</link>
+        <link>https://textes-a-la-pelle.fr?id=2</link>
         <description><![CDATA[Date limite : Non spécifiée. Consultez le site pour plus de détails.]]></description>
-        <guid isPermaLink="false">talp-1-Tue,22Dec</guid>
+        <guid isPermaLink="false">talp-2-Wed,23Dec</guid>
     </item>
     <item>
         <title><![CDATA[[Association Les Écrivains en Provence] Concours de nouvelles]]></title>
-        <link>https://textes-a-la-pelle.fr?id=2</link>
+        <link>https://textes-a-la-pelle.fr?id=3</link>
         <description><![CDATA[Date limite : Non spécifiée. Consultez le site pour plus de détails.]]></description>
-        <guid isPermaLink="false">talp-2-Tue,22Dec</guid>
+        <guid isPermaLink="false">talp-3-Wed,23Dec</guid>
     </item>
     <item>
         <title><![CDATA[[Revue Page poétique] Appel à textes - Page poétique n°21]]></title>
-        <link>https://textes-a-la-pelle.fr?id=3</link>
-        <description><![CDATA[Date limite : Non spécifiée. Consultez le site pour plus de détails.]]></description>
-        <guid isPermaLink="false">talp-3-Tue,22Dec</guid>
-    </item>
-    <item>
-        <title><![CDATA[[Association culturelle Lire sous les Halles] Concours de nouvelles 2027]]></title>
         <link>https://textes-a-la-pelle.fr?id=4</link>
         <description><![CDATA[Date limite : Non spécifiée. Consultez le site pour plus de détails.]]></description>
-        <guid isPermaLink="false">talp-4-Tue,22Dec</guid>
+        <guid isPermaLink="false">talp-4-Wed,23Dec</guid>
     </item>
 </channel>
 </rss>
