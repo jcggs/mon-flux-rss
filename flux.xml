@@ -4,36 +4,36 @@
     <title>Textes à la pelle - Flux Personnalisé</title>
     <link>https://textes-a-la-pelle.fr</link>
     <description>Suivi automatisé des derniers concours d'écriture.</description>
-    <lastBuildDate>Sat, 26 Dec 2026 22:25:31 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 01:45:05 GMT</lastBuildDate>
     <item>
-        <title><![CDATA[[Bibliothèque Lire au Vieil de Noirmoutier-en-l'Île] Concours de nouvelles - Dis-moi dix mots]]></title>
+        <title><![CDATA[[Société des Poètes et Artistes de France délégation Bretagne] Concours d'écriture 2027 de la SPAF Bretagne]]></title>
         <link>https://textes-a-la-pelle.fr?id=0</link>
         <description><![CDATA[Date limite : Non spécifiée. Consultez le site pour plus de détails.]]></description>
-        <guid isPermaLink="false">talp-0-Sat,26Dec</guid>
+        <guid isPermaLink="false">talp-0-Sun,27Dec</guid>
+    </item>
+    <item>
+        <title><![CDATA[[Bibliothèque Lire au Vieil de Noirmoutier-en-l'Île] Concours de nouvelles - Dis-moi dix mots]]></title>
+        <link>https://textes-a-la-pelle.fr?id=1</link>
+        <description><![CDATA[Date limite : Non spécifiée. Consultez le site pour plus de détails.]]></description>
+        <guid isPermaLink="false">talp-1-Sun,27Dec</guid>
     </item>
     <item>
         <title><![CDATA[[Festival Quais du Polar] Concours de nouvelles]]></title>
-        <link>https://textes-a-la-pelle.fr?id=1</link>
+        <link>https://textes-a-la-pelle.fr?id=2</link>
         <description><![CDATA[Date limite : Non spécifiée. Consultez le site pour plus de détails.]]></description>
-        <guid isPermaLink="false">talp-1-Sat,26Dec</guid>
+        <guid isPermaLink="false">talp-2-Sun,27Dec</guid>
     </item>
     <item>
         <title><![CDATA[[Fanzine Débandade] Appel à textes]]></title>
-        <link>https://textes-a-la-pelle.fr?id=2</link>
+        <link>https://textes-a-la-pelle.fr?id=3</link>
         <description><![CDATA[Date limite : Non spécifiée. Consultez le site pour plus de détails.]]></description>
-        <guid isPermaLink="false">talp-2-Sat,26Dec</guid>
+        <guid isPermaLink="false">talp-3-Sun,27Dec</guid>
     </item>
     <item>
         <title><![CDATA[[Bookbouquine Éditions] Résidence d'écriture pour se perfectionner dans l'écriture de nouvelles]]></title>
-        <link>https://textes-a-la-pelle.fr?id=3</link>
-        <description><![CDATA[Date limite : Non spécifiée. Consultez le site pour plus de détails.]]></description>
-        <guid isPermaLink="false">talp-3-Sat,26Dec</guid>
-    </item>
-    <item>
-        <title><![CDATA[[Service Culture et Vie des Campus de l’Université Bretagne Sud, Festival de films Pêcheurs du Monde] Concours de nouvelles - Concours d'écriture de nouvelle courte]]></title>
         <link>https://textes-a-la-pelle.fr?id=4</link>
         <description><![CDATA[Date limite : Non spécifiée. Consultez le site pour plus de détails.]]></description>
-        <guid isPermaLink="false">talp-4-Sat,26Dec</guid>
+        <guid isPermaLink="false">talp-4-Sun,27Dec</guid>
     </item>
 </channel>
 </rss>
